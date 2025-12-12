@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YouTube Clone 9 Grid</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    /* -------- HEADER -------- */
+    header {
+        height: 55px;
+        background: #fff;
+        border-bottom: 1px solid #ddd;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 20px;
+        position: fixed;
+        width: 100%;
+        z-index: 10;
+    }
+
+    header .logo {
+        font-size: 22px;
+        font-weight: bold;
+        color: #ff0000;
+    }
+
+    header .search-box {
+        width: 40%;
+        display: flex;
+    }
+
+    header input {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-right: none;
+    }
+
+    header button {
+        padding: 8px 15px;
+        border: 1px solid #ccc;
+        background: #f8f8f8;
+        cursor: pointer;
+    }
+
+    /* -------- SIDEBAR -------- */
+    .sidebar {
+        width: 230px;
+        background: #fff;
+        position: fixed;
+        top: 55px;
+        bottom: 0;
+        border-right: 1px solid #ddd;
+        padding-top: 20px;
+    }
+
+    .sidebar a {
+        display: block;
+        padding: 12px 20px;
+        text-decoration: none;
+        color: #000;
+        font-size: 15px;
+    }
+
+    .sidebar a:hover {
+        background: #f0f0f0;
+    }
+
+    /* -------- GRID (9 videos) -------- */
+    .content {
+        margin-left: 230px;
+        padding: 80px 20px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+    }
+
+    .video {
+        cursor: pointer;
+    }
+
+    .thumbnail {
+        width: 100%;
+        height: 180px;
+        border-radius: 10px;
+        object-fit: cover;
+    }
+
+    .details {
+        margin-top: 10px;
+        display: flex;
+        gap: 10px;
+    }
+
+    .details img {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+    }
+
+    .video-info {
+        font-size: 14px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">YouTube</div>
+    <div class="search-box">
+        <input type="text" placeholder="Search">
+        <button>🔍</button>
+    </div>
+    <div>😊</div>
+</header>
+
+<div class="sidebar">
+    <a href="#">Home</a>
+    <a href="#">Shorts</a>
+    <a href="#">Subscriptions</a>
+    <a href="#">Library</a>
+</div>
+
+<!-- ------------- 9 VIDEO GRID ------------- -->
+<div class="content">
+
+    <!-- 1 -->
+    <div class="video">
+        <img class="thumbnail" src="https://i.ytimg.com/vi/4qG4rF9pwJg/maxresdefault.jpg">
+        <div class="details">
+            <img src="https://i.pravatar.cc/50?img=1">
+            <div class="video-info">
+                <h4>Learn HTML in 10 Minutes</h4>
+                <p>Code Academy • 1.2M views</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="video">
+        <img class="thumbnail" src="https://i.ytimg.com/vi/V74l_zS1x8E/maxresdefault.jpg">
+        <div class="details">
+            <img src="https://i.pravatar.cc/50?img=2">
+            <div class="video-info">
+                <h4>JavaScript Full Course</h4>
+                <p>JS Mastery • 890k views</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="video">
+        <img class="thumbnail" src="https://i.ytimg.com/vi/M7FIvfx5J10/maxresdefault.jpg">
+        <div class="details">
+            <img src="https://i.pravatar.cc/50?img=3">
+            <div class="video-info">
+                <h4>Top 10 Coding Tips</h4>
+                <p>Dev World • 540k views</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="video">
+        <img class="thumbnail" src="https://i.ytimg.com/vi/3fumBcKC6RE/maxresdefault.jpg">
+        <div class="details">
+            <img src="https://i.pravatar.cc/50?img=4">
+            <div class="video-info">
+                <h4>How the Internet Works</h4>
+                <p>Tech Vision • 300k views</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="video">
+        <img class="thumbnail" src="https://i.ytimg.com/vi/f02mOEt11OQ/maxresdefault.jpg">
+        <div class="details">
+            <img src="https://i.pravatar.cc/50?img=5">
+            <div class="video-info">
+                <h4>AI Explained in 5 Minutes</h4>
+                <p>AI Lab • 1M views</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6 -->
+    <div class="video">
+        <img class="thumbnail" src="https://i.ytimg.com/vi/b4OH3vBANa4/maxresdefault.jpg">
+        <div class="details">
+            <img src="https://i.pravatar.cc/50?img=6">
+            <div class="video-info">
+                <h4>The Future of Tech</h4>
+                <p>World Tech • 2.3M views</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 7 -->
+    <div class="video">
+        <img class="thumbnail" src="https://i.ytimg.com/vi/ysz5S6PUM-U/maxresdefault.jpg">
+        <div class="details">
+            <img src="https://i.pravatar.cc/50?img=7">
+            <div class="video-info">
+                <h4>CSS Grid Complete Guide</h4>
+                <p>Design Hub • 420k views</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 8 -->
+    <div class="video">
+        <img class="thumbnail" src="https://i.ytimg.com/vi/jNQXAC9IVRw/maxresdefault.jpg">
+        <div class="details">
+            <img src="https://i.pravatar.cc/50?img=8">
+            <div class="video-info">
+                <h4>First YouTube Video Ever!</h4>
+                <p>YouTube • 290M views</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 9 -->
+    <div class="video">
+        <img class="thumbnail" src="https://i.ytimg.com/vi/sBws8MSXN7A/maxresdefault.jpg">
+        <div class="details">
+            <img src="https://i.pravatar.cc/50?img=9">
+            <div class="video-info">
+                <h4>React Crash Course</h4>
+                <p>React Dev • 1.8M views</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
